@@ -1,6 +1,6 @@
 # Photo Strip Short: your photos become a short that leads to the long video
 
-[![Photo Strip Short: your photos become a short that leads to the long video](guia/assets/banner-en.jpg)](https://inematds.github.io/short-tira/guia/en/)
+[![Photo Strip Short: your photos become a short that leads to the long video](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-short-tira/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Photo Strip Short is a free program that turns three or four photos and short se
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/short-tira/guia/en/** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
+Full guide: **https://linnoff88-dev.github.io/arckhe-short-tira/guia/en/** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
 ## Ask your AI to set it up with you
 
 Paste this into the Claude Code or Codex running on your computer:
 
 ```
-Read the repository https://github.com/inematds/short-tira (the whole README) and explain to me in simple language what it does and what it does not do. Don't install anything before I say yes.
+Read the repository https://github.com/linnoff88-dev/arckhe-short-tira (the whole README) and explain to me in simple language what it does and what it does not do. Don't install anything before I say yes.
 
 Once I say yes: download the repository into a folder of mine, check whether I have Python 3.10 or newer and ffmpeg, install whatever is missing, showing me the command first, and run the tests.
 
@@ -47,7 +47,7 @@ This kit is for making a short from the material you already have. For that, you
 You need Python 3.10+, `ffmpeg` and `ffprobe`. Tested on Linux; the code uses nothing exclusive to it, but Windows and macOS have not been tested.
 
 ```bash
-git clone https://github.com/inematds/short-tira
+git clone https://github.com/linnoff88-dev/arckhe-short-tira
 cd short-tira
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
@@ -115,7 +115,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 and exemplo/s
 
 ## Origin
 
-The format was born in the Memórias de Aventura series, from the [Aventuras INEMA](https://www.youtube.com/@aventurasinema) channel, to give each new long video a short.
+The format was born in the Memórias de Aventura series, from the [Aventuras ARCKHÉ AI](https://www.youtube.com/@aventurasinema) channel, to give each new long video a short.
 
 ## License
 

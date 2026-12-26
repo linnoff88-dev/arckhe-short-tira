@@ -77,7 +77,7 @@ Antes de publicar, olhe a folha e responda:
 
 ## 6. Um short para cada vídeo longo novo
 
-É assim que o canal Aventuras INEMA faz, com um serviço que roda sozinho. As peças:
+É assim que o canal Aventuras ARCKHÉ AI faz, com um serviço que roda sozinho. As peças:
 
 1. **Fonte:** cada vídeo longo guarda o texto, a voz por frase, as fotos e a capa numa pasta.
 2. **Montagem:** um script escreve o `short.json` com as frases do começo da história.
@@ -93,7 +93,7 @@ Para rodar todo dia no Linux, com um script seu que escreve os planos e chama o 
 # ~/.config/systemd/user/meus-shorts.service
 [Service]
 Type=oneshot
-ExecStart=%h/short-tira/.venv/bin/python %h/meus-shorts/faz.py
+ExecStart=%h/arckhe-short-tira/.venv/bin/python %h/meus-shorts/faz.py
 
 # ~/.config/systemd/user/meus-shorts.timer
 [Timer]

@@ -77,7 +77,7 @@ Before publishing, look at the sheet and answer:
 
 ## 6. A short for each new long video
 
-This is how the Aventuras INEMA channel does it, with a service that runs on its own. The pieces:
+This is how the Aventuras ARCKHÉ AI channel does it, with a service that runs on its own. The pieces:
 
 1. **Source:** each long video keeps its text, the voice for each sentence, the photos and the cover in one folder.
 2. **Assembly:** a script writes the `short.json` with the sentences from the beginning of the story.
@@ -93,7 +93,7 @@ To run it every day on Linux, with a script of your own that writes the plans an
 # ~/.config/systemd/user/meus-shorts.service
 [Service]
 Type=oneshot
-ExecStart=%h/short-tira/.venv/bin/python %h/meus-shorts/faz.py
+ExecStart=%h/arckhe-short-tira/.venv/bin/python %h/meus-shorts/faz.py
 
 # ~/.config/systemd/user/meus-shorts.timer
 [Timer]

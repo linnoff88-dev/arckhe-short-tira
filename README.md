@@ -1,6 +1,6 @@
 # Short em tira: suas fotos viram um short que leva ao vídeo longo
 
-[![Short em tira: suas fotos viram um short que leva ao vídeo longo](guia/assets/banner.jpg)](https://inematds.github.io/short-tira/guia/)
+[![Short em tira: suas fotos viram um short que leva ao vídeo longo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-short-tira/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ O Short em tira é um programa grátis que transforma três ou quatro fotos e fr
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/short-tira/guia/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-short-tira/guia/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
 ## Peça para a sua IA montar com você
 
 Cole no Claude Code ou no Codex que roda no seu computador:
 
 ```
-Leia o repositório https://github.com/inematds/short-tira (o README inteiro) e me explique em linguagem simples o que ele faz e o que ele não faz. Não instale nada antes do meu sim.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-short-tira (o README inteiro) e me explique em linguagem simples o que ele faz e o que ele não faz. Não instale nada antes do meu sim.
 
 Com o meu sim: baixe o repositório numa pasta minha, veja se tenho Python 3.10 ou mais novo e ffmpeg, instale o que faltar me mostrando o comando antes, e rode os testes.
 
@@ -47,7 +47,7 @@ Este kit serve para fazer um short a partir do material que você já tem. Para 
 Precisa de Python 3.10+, `ffmpeg` e `ffprobe`. Testado no Linux; o código não usa nada exclusivo dele, mas Windows e macOS não foram testados.
 
 ```bash
-git clone https://github.com/inematds/short-tira
+git clone https://github.com/linnoff88-dev/arckhe-short-tira
 cd short-tira
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
@@ -114,7 +114,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 e exemplo/sho
 
 ## Origem
 
-O formato nasceu na série Memórias de Aventura, do canal [Aventuras INEMA](https://www.youtube.com/@aventurasinema), para dar um short a cada vídeo longo novo.
+O formato nasceu na série Memórias de Aventura, do canal [Aventuras ARCKHÉ AI](https://www.youtube.com/@aventurasinema), para dar um short a cada vídeo longo novo.
 
 ## Licença
 

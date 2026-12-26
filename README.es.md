@@ -1,6 +1,6 @@
 # Short en tira: tus fotos se convierten en un short que lleva al video largo
 
-[![Short en tira: tus fotos se convierten en un short que lleva al video largo](guia/assets/banner-es.jpg)](https://inematds.github.io/short-tira/guia/es/)
+[![Short en tira: tus fotos se convierten en un short que lleva al video largo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-short-tira/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Short en tira es un programa gratis que convierte tres o cuatro fotos y frases c
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/short-tira/guia/es/** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-short-tira/guia/es/** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
 
 ## Pídele a tu IA que lo arme contigo
 
 Pega esto en Claude Code o en Codex que funcione en tu computadora:
 
 ```
-Lee el repositorio https://github.com/inematds/short-tira (el README completo) y explícame en lenguaje simple qué hace y qué no hace. No instales nada antes de que yo diga que sí.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-short-tira (el README completo) y explícame en lenguaje simple qué hace y qué no hace. No instales nada antes de que yo diga que sí.
 
 Con mi sí: descarga el repositorio en una carpeta mía, revisa si tengo Python 3.10 o más nuevo y ffmpeg, instala lo que falte mostrándome antes el comando, y ejecuta las pruebas.
 
@@ -47,7 +47,7 @@ Este kit sirve para hacer un short a partir del material que ya tienes. Para eso
 Necesita Python 3.10+, `ffmpeg` y `ffprobe`. Probado en Linux; el código no usa nada exclusivo de ese sistema, pero no se probó en Windows ni en macOS.
 
 ```bash
-git clone https://github.com/inematds/short-tira
+git clone https://github.com/linnoff88-dev/arckhe-short-tira
 cd short-tira
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
@@ -115,7 +115,7 @@ python3 tira.py exemplo/short.json --render    # exemplo/short.mp4 y exemplo/sho
 
 ## Origen
 
-El formato nació en la serie Memórias de Aventura, del canal [Aventuras INEMA](https://www.youtube.com/@aventurasinema), para darle un short a cada video largo nuevo.
+El formato nació en la serie Memórias de Aventura, del canal [Aventuras ARCKHÉ AI](https://www.youtube.com/@aventurasinema), para darle un short a cada video largo nuevo.
 
 ## Licencia
 
